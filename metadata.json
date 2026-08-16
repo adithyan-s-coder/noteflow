@@ -1,0 +1,6 @@
+{
+  "name": "NoteFlow AI",
+  "description": "AI voice note transcription, structured summaries, action items, and deadline extractor powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
